@@ -1,0 +1,30 @@
+# Nuxt build / dev
+.nuxt
+.output
+.data
+dist
+
+# Dependencies
+node_modules
+
+# Logs & temp
+logs
+*.log
+npm-debug.log*
+.npm
+.cache
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Test / coverage
+coverage
